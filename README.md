@@ -1,4 +1,5 @@
-# KampusTask by Samuel
+# KampusTask 
+*by samuel*
 
 KampusTask adalah aplikasi Android berbahasa Indonesia untuk mencatat tugas kuliah, memantau tenggat, dan mengerjakan proyek bareng teman.
 
