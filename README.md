@@ -1,4 +1,4 @@
-# KampusTask
+# KampusTask by Samuel
 
 KampusTask adalah aplikasi Android berbahasa Indonesia untuk mencatat tugas kuliah, memantau tenggat, dan mengerjakan proyek bareng teman.
 
@@ -10,7 +10,6 @@ KampusTask adalah aplikasi Android berbahasa Indonesia untuk mencatat tugas kuli
 2. Buka file APK yang diunduh. Jika Android meminta izin, izinkan pemasangan dari browser atau pengelola file yang kamu pakai.
 3. Buka KampusTask, lalu pilih **Daftar sekarang** atau masuk dengan akun KampusTask yang sudah ada.
 
-Versi ini otomatis memakai server KampusTask. Kamu bisa langsung daftar atau masuk tanpa mengisi alamat server.
 
 ## Fitur
 
@@ -22,7 +21,3 @@ Versi ini otomatis memakai server KampusTask. Kamu bisa langsung daftar atau mas
 ## Teknologi
 
 Aplikasi dibuat dengan **React Native, Expo, dan TypeScript**. API **Node.js dan Express** berjalan di **Vercel** dan menggunakan database **PostgreSQL di Neon**. GitHub Releases digunakan untuk mengunduh APK.
-
-## Laporkan masalah
-
-Kalau ada kendala, tulis versi aplikasi, versi Android, dan langkah yang memunculkan masalah di [GitHub Issues](../../issues). Hindari menyertakan kata sandi atau data pribadi.
